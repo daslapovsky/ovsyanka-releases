@@ -1,0 +1,13 @@
+{
+  "addons": {
+    "meet-speaker-bridge@local": {
+      "updates": [
+        {
+          "version": "0.4.3",
+          "update_link": "https://github.com/daslapovsky/ovsyanka-releases/releases/download/bridge-v0.4.3/ovsyanka-bridge-firefox.xpi",
+          "update_hash": "sha256:235adc34ff6450401302e61400f32e64cefcf9ea32dabe23bc2abab526053015"
+        }
+      ]
+    }
+  }
+}
