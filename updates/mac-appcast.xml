@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+  <channel>
+    <title>Ovsyanka</title>
+    <item>
+      <title>0.1.4</title>
+      <pubDate>Thu, 10 Dec 2026 15:03:01 +0000</pubDate>
+      <sparkle:version>888</sparkle:version>
+      <sparkle:shortVersionString>0.1.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description>&lt;ul&gt;&lt;li&gt;Fastfile: notarize the DMG without bundle_id&lt;/li&gt;&lt;li&gt;Sparkle: owner's public EdDSA key&lt;/li&gt;&lt;li&gt;Extension tests: css-what 8.1.0 (osv-scan)&lt;/li&gt;&lt;li&gt;Mac: Sparkle updates and a notarized DMG&lt;/li&gt;&lt;li&gt;Summaries: Qwen on the iPhone, Mac in parts, Ovsyanka Cloud and auto-summary&lt;/li&gt;&lt;li&gt;Dependabot: fastlane's Gemfile&lt;/li&gt;&lt;li&gt;PLAN: cloud summaries, text only, own key first&lt;/li&gt;&lt;li&gt;Docs: store listings point to www.ovsyanka.app&lt;/li&gt;&lt;li&gt;Docs: AMO description links the app&lt;/li&gt;&lt;li&gt;Bridge 0.4.4 for AMO listing&lt;/li&gt;&lt;li&gt;Bridge 0.4.3: store builds, Firefox self-updates, both Chrome ids&lt;/li&gt;&lt;li&gt;Releases: public downloads go to ovsyanka-releases&lt;/li&gt;&lt;li&gt;Docs: PLAN additions — future items and summary comparison results&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/daslapovsky/ovsyanka-releases/releases/download/v0.1.4/Ovsyanka-0.1.4-mac.zip" length="45460192" type="application/octet-stream" sparkle:edSignature="00lzgtFFd56wAVQx5eCndatkZpWMu/tWNbgv8Zv29AshVLFDbnzZZKnLmy0iO7HL46HcFAn910ppEQ6pYaEsDg=="></enclosure>
+    </item>
+  </channel>
+</rss><!-- sparkle-signatures:
+edSignature: rA3HXcDPE6tA2lwlfJ6fenyJqiJBWfc1sUUE+2EqjGGoM1vXgE1rjXwsuLAkzzhELZoEr8n6TRpryuGvdOdbBg==
+length: 1957
+-->
