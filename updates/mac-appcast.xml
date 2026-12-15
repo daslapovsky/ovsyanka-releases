@@ -4,12 +4,20 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>Ovsyanka</title>
     <item>
+      <title>0.1.7</title>
+      <pubDate>Tue, 15 Dec 2026 12:14:29 +0000</pubDate>
+      <sparkle:version>933</sparkle:version>
+      <sparkle:shortVersionString>0.1.7</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description>&lt;ul&gt;&lt;li&gt;Cloud: free accounts with Sign in with Apple&lt;/li&gt;&lt;li&gt;Licences: iPhone libraries, Hugging Face copyright on the Nemotron port&lt;/li&gt;&lt;li&gt;Stores: the extension sends nothing; say what cloud summaries send&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/daslapovsky/ovsyanka-releases/releases/download/v0.1.7/Ovsyanka-0.1.7-mac.zip" length="45534055" type="application/octet-stream" sparkle:edSignature="ExS6bxDFQAbdaiEqFtHCZI2rrYAxBwJdcVsTJdjYM0JRxu/+m6XjYF2Fc1nm1lgywkTjmRf3sX/9e4cHmphcBg=="></enclosure>
+    </item>
+    <item>
       <title>0.1.6</title>
       <pubDate>Sun, 13 Dec 2026 11:58:32 +0000</pubDate>
       <sparkle:version>902</sparkle:version>
       <sparkle:shortVersionString>0.1.6</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description>&lt;ul&gt;&lt;li&gt;Bridge: allow the Chrome Web Store's extension id&lt;/li&gt;&lt;/ul&gt;</description>
       <enclosure url="https://github.com/daslapovsky/ovsyanka-releases/releases/download/v0.1.6/Ovsyanka-0.1.6-mac.zip" length="45493213" type="application/octet-stream" sparkle:edSignature="6oxp8695gLBwqOq1g3dxv2K2+PLnzGDJAI+kFSvifKvb3qrmANG0ylGoCA/b5h/qazzXKSW5yH2fH5bNraAXDQ=="></enclosure>
     </item>
     <item>
@@ -30,6 +38,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: q/kJS4xu9mJsSU0PD+nGlE7oMokmHLEzi0KNCrKW1b9kBxfJ6D0Q1dAG5J8tgx22/+HWjTUswsr2xcc53hGiAA==
-length: 2324
+edSignature: jpnz2UFrxFJ4cbCfvtcGmsDajO/43+fCiUof928dl+DK7FFO9KdinhO/Kd5hHPsihfVWJD8rviofI5K3inqIBg==
+length: 3085
 -->
