@@ -4,12 +4,20 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>Ovsyanka</title>
     <item>
+      <title>0.1.8</title>
+      <pubDate>Thu, 17 Dec 2026 17:46:54 +0000</pubDate>
+      <sparkle:version>942</sparkle:version>
+      <sparkle:shortVersionString>0.1.8</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description>&lt;ul&gt;&lt;li&gt;LICENSE covers the source only; the policy covers the website; the Mac copyright names the owner&lt;/li&gt;&lt;li&gt;Settings › Calls: Get the extension opens the Chrome Web Store listing&lt;/li&gt;&lt;li&gt;Cloud: show and store Ovsyanka Cloud, never the model&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/daslapovsky/ovsyanka-releases/releases/download/v0.1.8/Ovsyanka-0.1.8-mac.zip" length="45539948" type="application/octet-stream" sparkle:edSignature="Ng368FGPdiilfR4zbBdvgzSiDITF1fPZtwfWubQGjgRUvjm5JJZo8vreUczqYtrXZzK9PfG351rKJ4SPW4GoCw=="></enclosure>
+    </item>
+    <item>
       <title>0.1.7</title>
       <pubDate>Tue, 15 Dec 2026 12:14:29 +0000</pubDate>
       <sparkle:version>933</sparkle:version>
       <sparkle:shortVersionString>0.1.7</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description>&lt;ul&gt;&lt;li&gt;Cloud: free accounts with Sign in with Apple&lt;/li&gt;&lt;li&gt;Licences: iPhone libraries, Hugging Face copyright on the Nemotron port&lt;/li&gt;&lt;li&gt;Stores: the extension sends nothing; say what cloud summaries send&lt;/li&gt;&lt;/ul&gt;</description>
       <enclosure url="https://github.com/daslapovsky/ovsyanka-releases/releases/download/v0.1.7/Ovsyanka-0.1.7-mac.zip" length="45534055" type="application/octet-stream" sparkle:edSignature="ExS6bxDFQAbdaiEqFtHCZI2rrYAxBwJdcVsTJdjYM0JRxu/+m6XjYF2Fc1nm1lgywkTjmRf3sX/9e4cHmphcBg=="></enclosure>
     </item>
     <item>
@@ -38,6 +46,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: jpnz2UFrxFJ4cbCfvtcGmsDajO/43+fCiUof928dl+DK7FFO9KdinhO/Kd5hHPsihfVWJD8rviofI5K3inqIBg==
-length: 3085
+edSignature: Lcjm/7acv77XdLBiRJYC5fhU6ljYUZ0F72gOTliHM0yW/TW1BbcMMczZy1f7YA6R0j6Ta/bw/n7KcGTWArbyAA==
+length: 3712
 -->
