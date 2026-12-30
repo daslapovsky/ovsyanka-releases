@@ -4,12 +4,20 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>Ovsyanka</title>
     <item>
+      <title>0.1.9</title>
+      <pubDate>Wed, 30 Dec 2026 00:44:28 +0000</pubDate>
+      <sparkle:version>1214</sparkle:version>
+      <sparkle:shortVersionString>0.1.9</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description>&lt;ul&gt;&lt;li&gt;UI copy: honest privacy lines, shorter Settings, one name per action&lt;/li&gt;&lt;li&gt;Model downloads resume after the app is quit or killed&lt;/li&gt;&lt;li&gt;Join a meeting from a reminder and record when the call starts&lt;/li&gt;&lt;li&gt;Parakeet Ultra for English and GigaAM v4 for Russian by default&lt;/li&gt;&lt;li&gt;Leave out the call's echo on the microphone (Experimental, off)&lt;/li&gt;&lt;li&gt;Re-transcription: decode touching lines as one&lt;/li&gt;&lt;li&gt;Apple Intelligence summaries on the Mac, summary labelling and more languages&lt;/li&gt;&lt;li&gt;Stop any recording with its call, not only the offer's&lt;/li&gt;&lt;li&gt;Docs: PCC summaries and phrase playback are merged&lt;/li&gt;&lt;li&gt;Bump the pub-minor-and-patch group across 1 directory with 3 updates&lt;/li&gt;&lt;li&gt;Bump jsdom from 31.2.0 to 31.3.0 in /extension/tests in the npm-minor-and-patch group across 1 directory&lt;/li&gt;&lt;li&gt;Bench: GigaAM v4 among the bench's own models&lt;/li&gt;&lt;li&gt;Minor fixes: no Mac code in the iPhone build, summary failures logged, test nits, iOS tests script&lt;/li&gt;&lt;li&gt;Phrase playback: hear the turn behind a summary item&lt;/li&gt;&lt;li&gt;iPhone: summaries in Apple's Private Cloud Compute (opt-in)&lt;/li&gt;&lt;li&gt;OSV: domutils reviewed exception; CI on Flutter 3.50.4&lt;/li&gt;&lt;li&gt;Tests: review, cleanup, fromModel removed&lt;/li&gt;&lt;li&gt;CI: no second run on the merge to main&lt;/li&gt;&lt;li&gt;Plus: one post per transaction; the Sandbox run recorded&lt;/li&gt;&lt;li&gt;Ovsyanka Plus: StoreKit 2 on the iPhone, the tier on the Mac&lt;/li&gt;&lt;li&gt;Record language shown and switchable where a recording starts&lt;/li&gt;&lt;li&gt;Extension tests: parse5 8.1.1 (osv-scan, GHSA-wp8c-jm64-5g84)&lt;/li&gt;&lt;li&gt;Mac: choose the language when re-transcribing&lt;/li&gt;&lt;li&gt;Contact address: support@ovsyanka.app&lt;/li&gt;&lt;li&gt;Sign in with Apple: Apple's own button on the Mac and the iPhone&lt;/li&gt;&lt;li&gt;Bump actions/setup-node from 7.1.0 to 7.2.0&lt;/li&gt;&lt;li&gt;Bump fastlane from 2.240.1 to 2.242.0 in /app&lt;/li&gt;&lt;li&gt;Bump the npm-minor-and-patch group across 1 directory with 2 updates&lt;/li&gt;&lt;li&gt;Bump the pub-minor-and-patch group across 2 directories with 5 updates&lt;/li&gt;&lt;li&gt;Test: fix the flaky Nemotron diarizer test&lt;/li&gt;&lt;li&gt;Docs: long meetings in windows, and pending plan items&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/daslapovsky/ovsyanka-releases/releases/download/v0.1.9/Ovsyanka-0.1.9-mac.zip" length="46040696" type="application/octet-stream" sparkle:edSignature="MB3kwPlZyTpnmnuxNgJPmau6VSWy2q9MvvVEGz1S+4cQEiyDxhPkVnZh+mlJUAbl58kfS29gGdf1z135ldniAQ=="></enclosure>
+    </item>
+    <item>
       <title>0.1.8</title>
       <pubDate>Thu, 17 Dec 2026 17:46:54 +0000</pubDate>
       <sparkle:version>942</sparkle:version>
       <sparkle:shortVersionString>0.1.8</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description>&lt;ul&gt;&lt;li&gt;LICENSE covers the source only; the policy covers the website; the Mac copyright names the owner&lt;/li&gt;&lt;li&gt;Settings › Calls: Get the extension opens the Chrome Web Store listing&lt;/li&gt;&lt;li&gt;Cloud: show and store Ovsyanka Cloud, never the model&lt;/li&gt;&lt;/ul&gt;</description>
       <enclosure url="https://github.com/daslapovsky/ovsyanka-releases/releases/download/v0.1.8/Ovsyanka-0.1.8-mac.zip" length="45539948" type="application/octet-stream" sparkle:edSignature="Ng368FGPdiilfR4zbBdvgzSiDITF1fPZtwfWubQGjgRUvjm5JJZo8vreUczqYtrXZzK9PfG351rKJ4SPW4GoCw=="></enclosure>
     </item>
     <item>
@@ -46,6 +54,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: Lcjm/7acv77XdLBiRJYC5fhU6ljYUZ0F72gOTliHM0yW/TW1BbcMMczZy1f7YA6R0j6Ta/bw/n7KcGTWArbyAA==
-length: 3712
+edSignature: c0P/656DXX+2K3DBULBmKr4u4+0Pjh/WbhcfkZIOPj/VRqI84LQ17Qmh9cep9LB2F2Zo6rCtvcvieSzdTSt2Bw==
+length: 6469
 -->
